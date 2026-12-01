@@ -1,89 +1,89 @@
 <div align="center">
 
-![banner](https://raw.githubusercontent.com/Mohith32/Mohith32/main/banner.png)
+<img src="https://raw.githubusercontent.com/Mohith32/Mohith32/main/banner.png" width="100%" alt="Mohith Kumar"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=480&lines=Building+systems+that+hold+up+under+pressure.;I+go+one+level+deeper;full-stack.)](https://git.io/typing-svg)
+### Founding Engineer at Swirl · I design, build and ship whole products
+
+<sub>AI-powered apps · backend systems · mobile · security</sub>
+
+<br/><br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-mohithkumar.vercel.app-161B22?style=for-the-badge&logo=googlechrome&logoColor=58A6FF&labelColor=0D1117)](https://mohithkumar.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mohithkumar2907-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF&labelColor=0D1117)](https://linkedin.com/in/mohithkumar2907)
 
 </div>
-
----
-
-### About me
-
-- Final-year CS @ BVRIT Narsapur
-- Founding Engineer @ **Swirl** - a pre-launch fashion discovery app, handling frontend, backend, AI QA, and deployment
-- BAJA SAE 2025 - **All India Rank 3**
-  ACC sub-team lead · Adaptive Cruise Control & AEB
-- Currently building **X-QSO**, a hybrid post-quantum cryptography platform (AES-256 + ML-KEM/ML-DSA + simulated QKD)
-- I'd rather understand *why* HikariCP pools connections
-  than just configure it
-- Long-term pull toward robotics and systems-level engineering
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-mohithkumar.vercel.app-161B22?style=flat-square&logo=googlechrome&logoColor=58A6FF&labelColor=0D1117)](https://mohithkumar.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohith%20Kumar-161B22?style=flat-square&logo=linkedin&logoColor=58A6FF&labelColor=0D1117)](https://linkedin.com/in/mohithkumar2907)
-[![GitHub](https://img.shields.io/badge/GitHub-Mohith32-161B22?style=flat-square&logo=github&logoColor=58A6FF&labelColor=0D1117)](https://github.com/Mohith32)
+## Now
 
----
+- **Founding Engineer @ [Swirl](https://swirl.style)**, a fashion discovery app now live on the App Store and Play Store. I own the AI engine, recommendation system, app, backend, database and CI/CD.
+- **Building X-QSO**, a hybrid post-quantum cryptography platform with explainable AI security analysis.
+- **Heading toward** robotics and autonomous systems, with AI, systems and security as my specialization.
 
-### Tech stack
+<br/>
 
-<div align="left">
+## Featured · Swirl
 
-**Core**
+<table>
+<tr>
+<td width="65%" valign="top">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="36" title="Java"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="36" title="Spring Boot"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="36" title="React / React Native"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="36" title="PostgreSQL"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="36" title="Redis"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" width="36" title="Docker"/>
+**Fashion discovery, powered by visual AI.** Shipped end to end, from design to store release.
 
-**Also work with**
+- Recommendation engine on **FashionCLIP** embeddings with **Qdrant** vector search
+- **React Native** app for iOS and Android
+- Backend, database, scraping pipeline and **CI/CD**
+- App Store and Play Store releases, plus internal testing
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" title="Python"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="36" title="FastAPI"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="36" title="TypeScript"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neo4j/neo4j-original.svg" width="36" title="Neo4j"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" title="Git"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="36" title="Linux"/>
+</td>
+<td width="35%" align="center" valign="middle">
 
-</div>
+[![App Store](https://img.shields.io/badge/App_Store-0D1117?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/swirl/id6761927064)
 
----
+[![Google Play](https://img.shields.io/badge/Google_Play-0D1117?style=for-the-badge&logo=googleplay&logoColor=58A6FF)](https://play.google.com/store/apps/details?id=com.swirl.style)
 
-### Projects
+[![Website](https://img.shields.io/badge/swirl.style-0D1117?style=for-the-badge&logo=safari&logoColor=58A6FF)](https://swirl.style)
 
-| Project | What it does | Stack |
-|---|---|---|
-| **X-QSO** | Hybrid cryptography platform combining AES-256, post-quantum crypto (ML-KEM, ML-DSA), and simulated QKD (BB84/Qiskit) with explainable AI security analysis | Python · Qiskit · Cryptography |
-| **[Wave](https://github.com/Mohith32/Wave)** | End-to-end encrypted messaging — per-message AES keys, RSA key exchange, Redis Pub/Sub for horizontal scaling | Spring Boot · React Native · PostgreSQL · Redis · JWT |
-| **StillMe** | AI dementia companion agent with a living memory knowledge graph, voice I/O, and cognitive decline monitoring | Neo4j · Spring Boot · FastAPI · AWS Bedrock · React Native |
-| **DevMentor** | AI-powered VS Code mentor for real-time coding guidance | Spring Boot · Claude API · PostgreSQL · Redis |
+</td>
+</tr>
+</table>
 
----
+<br/>
 
-### GitHub activity
+## Projects
+
+| | Project | What it does | Built with |
+|:-:|---|---|---|
+| 🔐 | **X-QSO** | Orchestrates AES-256, post-quantum crypto (ML-KEM, ML-DSA) and simulated QKD (BB84), with an XGBoost + SHAP layer that explains which algorithm to use and why | Python · Qiskit · XGBoost · SHAP |
+| 🛍️ | **Flick** <sub>`in progress`</sub> | Fashion discovery platform with vector search at its core | Flutter · Go · FastAPI · Qdrant · Docker · Azure |
+| 🧠 | **DevMentor** | VS Code extension that mentors you in real time through an agentic AI pipeline | Spring Boot · TypeScript · Claude API · PostgreSQL · Redis |
+| 💬 | **StillMe** | AI dementia companion with a living memory knowledge graph and voice I/O, built for the Capgemini AgentifAI Buildathon 2026 | Neo4j · Spring Boot · FastAPI · AWS Bedrock · React Native |
+
+<br/>
+
+## Toolkit
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,py,fastapi,go,ts,react,flutter&theme=dark" alt="Languages and frameworks"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,docker,azure,aws,githubactions,linux,git&theme=dark" alt="Data and infrastructure"/>
+</p>
+
+<p align="center"><sub>plus Qdrant · Neo4j · Qiskit · Claude API · AWS Bedrock</sub></p>
+
+<br/>
+
+## Off the keyboard
+
+🏎️ **BAJA SAE 2025, All India Rank 3.** Led the ACC sub-team, building Adaptive Cruise Control and Automatic Emergency Braking.
+
+<br/>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mohith32&theme=tokyonight&hide_border=true" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohith32&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" width="41%" />
+**Open to** startup and product roles, and collaborations on backend systems, applied AI and security.
 
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohith32&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-*Open to collaborating on backend systems, crypto/security, and agentic AI*
-**Drop a message →** [Portfolio](https://mohithkumar.vercel.app) · [linkedin.com/in/mohithkumar2907](https://linkedin.com/in/mohithkumar2907)
+[Portfolio](https://mohithkumar.vercel.app) · [LinkedIn](https://linkedin.com/in/mohithkumar2907)
 
 </div>
