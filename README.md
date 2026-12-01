@@ -2,9 +2,9 @@
 
 <img src="https://raw.githubusercontent.com/Mohith32/Mohith32/main/banner.png" width="100%" alt="Mohith Kumar"/>
 
-### Founding Engineer at Swirl · I design, build and ship whole products
+### I build AI-powered products end to end
 
-<sub>AI-powered apps · backend systems · mobile · security</sub>
+<sub>from the embedding model to the App Store · backend · mobile · security</sub>
 
 <br/><br/>
 
@@ -15,21 +15,22 @@
 
 <br/>
 
-## Now
+## What I do
 
-- **Founding Engineer @ [Swirl](https://swirl.style)**, a fashion discovery app now live on the App Store and Play Store. I own the AI engine, recommendation system, app, backend, database and CI/CD.
+- **Ship real products, not demos.** Design, mobile app, backend, AI, CI/CD and store release, all the way to users' phones.
+- **Go one level deeper.** Vector search, recommendation systems, agentic pipelines and the infrastructure under them.
 - **Building X-QSO**, a hybrid post-quantum cryptography platform with explainable AI security analysis.
-- **Heading toward** robotics and autonomous systems, with AI, systems and security as my specialization.
+- **Heading toward** robotics and autonomous systems.
 
 <br/>
 
-## Featured · Swirl
+## Shipped · Swirl
 
 <table>
 <tr>
 <td width="65%" valign="top">
 
-**Fashion discovery, powered by visual AI.** Shipped end to end, from design to store release.
+**Fashion discovery, powered by visual AI.** Live on iOS and Android, built end to end from design to store release.
 
 - Recommendation engine on **FashionCLIP** embeddings with **Qdrant** vector search
 - **React Native** app for iOS and Android
