@@ -2,9 +2,9 @@
 
 <img src="https://raw.githubusercontent.com/Mohith32/Mohith32/main/banner.png" width="100%" alt="Mohith Kumar"/>
 
-### I build AI-powered products end to end
+### I take products from zero to shipped, and build the systems that keep them standing.
 
-<sub>from the embedding model to the App Store · backend · mobile · security</sub>
+<sub>product thinking · system architecture · applied AI · security</sub>
 
 <br/><br/>
 
@@ -15,27 +15,28 @@
 
 <br/>
 
-## What I do
+## How I build
 
-- **Ship real products, not demos.** Design, mobile app, backend, AI, CI/CD and store release, all the way to users' phones.
-- **Go one level deeper.** Vector search, recommendation systems, agentic pipelines and the infrastructure under them.
-- **Building X-QSO**, a hybrid post-quantum cryptography platform with explainable AI security analysis.
-- **Heading toward** robotics and autonomous systems.
+- **Problem first, stack second.** I start from what the user actually needs, then choose the architecture that serves it.
+- **Right-sized systems.** Production-grade design, latency and reliability, without Kubernetes or microservices for show.
+- **Own the whole thing.** Product, design, code, data, infra, release, and what happens after launch.
+- **One level deeper.** I want to know *why* the database pools connections, not just how to configure it.
+- **Lead from the front.** I've led engineering teams on the track and in the lab, and I can defend every layer of what we build.
 
 <br/>
 
-## Shipped · Swirl
+## Shipped
 
 <table>
 <tr>
 <td width="65%" valign="top">
 
-**Fashion discovery, powered by visual AI.** Live on iOS and Android, built end to end from design to store release.
+### Swirl
+**A fashion discovery app that recommends clothes by how they look, not just how they're tagged.** Taken from idea to live on iOS and Android.
 
-- Recommendation engine on **FashionCLIP** embeddings with **Qdrant** vector search
-- **React Native** app for iOS and Android
-- Backend, database, scraping pipeline and **CI/CD**
-- App Store and Play Store releases, plus internal testing
+- **AI:** every item is turned into a FashionCLIP image embedding and searched by visual similarity in **Qdrant**, so recommendations follow style, colour and silhouette
+- **Platform:** React Native app, backend, database, web scraping pipeline and CI/CD
+- **Product:** UI/UX, internal tester program, App Store and Play Store releases
 
 </td>
 <td width="35%" align="center" valign="middle">
@@ -50,28 +51,38 @@
 </tr>
 </table>
 
+**Network** · A swipe-based discovery app for the BITS Pilani student community, taken to production and since retired. <sub>React Native · Node.js</sub>
+
 <br/>
 
-## Projects
+## Building now
 
-| | Project | What it does | Built with |
-|:-:|---|---|---|
-| 🔐 | **X-QSO** | Orchestrates AES-256, post-quantum crypto (ML-KEM, ML-DSA) and simulated QKD (BB84), with an XGBoost + SHAP layer that explains which algorithm to use and why | Python · Qiskit · XGBoost · SHAP |
-| 🛍️ | **Flick** <sub>`in progress`</sub> | Fashion discovery platform with vector search at its core | Flutter · Go · FastAPI · Qdrant · Docker · Azure |
-| 🧠 | **DevMentor** | VS Code extension that mentors you in real time through an agentic AI pipeline | Spring Boot · TypeScript · Claude API · PostgreSQL · Redis |
-| 💬 | **StillMe** | AI dementia companion with a living memory knowledge graph and voice I/O, built for the Capgemini AgentifAI Buildathon 2026 | Neo4j · Spring Boot · FastAPI · AWS Bedrock · React Native |
+| Project | What it is | Built with |
+|---|---|---|
+| **X-QSO** | Hybrid cryptography platform blending AES-256, post-quantum crypto (ML-KEM, ML-DSA) and simulated QKD (BB84), with an explainable AI layer that picks the right algorithm and shows why. Six-person team. | Python · Qiskit · XGBoost · SHAP |
+| **Autonomous Delivery Robot** | Leading a college-sanctioned team turning an electric ride-on vehicle into an autonomous campus delivery platform: waypoint navigation, obstacle avoidance and QR-based parcel unlock. | Jetson Orin Nano · Arduino Mega · Computer Vision |
+| **Kavach** | A pre-payment check that flags investment scams before the money moves. AI plus security, built with a co-founder mindset. | Flutter · Python |
+| **Flick** | Fashion discovery platform built around vector search, on my own cloud stack. | Flutter · Go · FastAPI · Qdrant · Docker · Azure |
+
+<br/>
+
+## Earlier work
+
+**StillMe** · AI dementia companion with a living memory knowledge graph, voice I/O and cognitive decline monitoring. Built for the Capgemini AgentifAI Buildathon 2026. <sub>Neo4j · Spring Boot · FastAPI · AWS Bedrock · React Native</sub>
+
+**Research** · Perception-to-action pipeline for real-time pothole response in autonomous vehicles. <sub>YOLOv8 · ByteTrack · Inverse Perspective Mapping</sub>
 
 <br/>
 
 ## Toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,py,fastapi,go,ts,react,flutter&theme=dark" alt="Languages and frameworks"/>
+  <img src="https://skillicons.dev/icons?i=py,java,go,ts,fastapi,spring,react,flutter&theme=dark" alt="Languages and frameworks"/>
   <br/>
   <img src="https://skillicons.dev/icons?i=postgres,redis,docker,azure,aws,githubactions,linux,git&theme=dark" alt="Data and infrastructure"/>
 </p>
 
-<p align="center"><sub>plus Qdrant · Neo4j · Qiskit · Claude API · AWS Bedrock</sub></p>
+<p align="center"><sub>plus Qdrant · Neo4j · Qiskit · Claude API · AWS Bedrock · Jetson</sub></p>
 
 <br/>
 
@@ -79,11 +90,13 @@
 
 🏎️ **BAJA SAE 2025, All India Rank 3.** Led the ACC sub-team, building Adaptive Cruise Control and Automatic Emergency Braking.
 
+🤖 **Long game:** robotics and autonomous systems, with AI, systems and security as my edge.
+
 <br/>
 
 <div align="center">
 
-**Open to** startup and product roles, and collaborations on backend systems, applied AI and security.
+**Looking for** early-stage startups and product teams that want an engineer who owns outcomes, not just tickets.
 
 [Portfolio](https://mohithkumar.vercel.app) · [LinkedIn](https://linkedin.com/in/mohithkumar2907)
 
