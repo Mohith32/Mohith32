@@ -1,103 +1,69 @@
-<div align="center">
+# Mohith Kumar
 
-<img src="https://raw.githubusercontent.com/Mohith32/Mohith32/main/banner.png" width="100%" alt="Mohith Kumar"/>
+**I take products from an idea to people's phones, and I own every layer in between.**
 
-### I take products from zero to shipped, and build the systems that keep them standing.
+I make the product calls, design how it should look and feel, architect the system underneath, write the code and run the releases. I like the parts most people skip: systems that stay fast under load, search and recommendations built on LLMs, and privacy designed in from day one.
 
-<sub>product thinking · system architecture · applied AI · security</sub>
+Right now I'm building **X-QSO**, a post-quantum security platform, and leading a team turning an electric ride-on into an **autonomous campus delivery robot**.
 
-<br/><br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-mohithkumar.vercel.app-161B22?style=for-the-badge&logo=googlechrome&logoColor=58A6FF&labelColor=0D1117)](https://mohithkumar.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mohithkumar2907-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF&labelColor=0D1117)](https://linkedin.com/in/mohithkumar2907)
-
-</div>
+[Portfolio](https://mohithkumar.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mohithkumar2907) · [Résumé](https://mohithkumar.vercel.app/resume.pdf) · [mohithkumar3255@gmail.com](mailto:mohithkumar3255@gmail.com)
 
 <br/>
 
-## How I build
-
-- **Problem first, stack second.** I start from what the user actually needs, then choose the architecture that serves it.
-- **Right-sized systems.** Production-grade design, latency and reliability, without Kubernetes or microservices for show.
-- **Own the whole thing.** Product, design, code, data, infra, release, and what happens after launch.
-- **One level deeper.** I want to know *why* the database pools connections, not just how to configure it.
-- **Lead from the front.** I've led engineering teams on the track and in the lab, and I can defend every layer of what we build.
-
-<br/>
-
-## Shipped
-
-<table>
-<tr>
-<td width="65%" valign="top">
+## Work
 
 ### Swirl
-**A fashion discovery app that recommends clothes by how they look, not just how they're tagged.** Taken from idea to live on iOS and Android.
+**Fashion discovery, live on Google Play and the App Store.**
 
-- **AI:** every item is turned into a FashionCLIP image embedding and searched by visual similarity in **Qdrant**, so recommendations follow style, colour and silhouette
-- **Platform:** React Native app, backend, database, web scraping pipeline and CI/CD
-- **Product:** UI/UX, internal tester program, App Store and Play Store releases
+I designed and built the entire app: the design system, the client architecture and every feature in it. That includes natural language search powered by an LLM, Curations, affiliate revenue, and the recommendation engine behind the personalized feed. I also run both store releases, from build pipelines to rollout.
 
-</td>
-<td width="35%" align="center" valign="middle">
+<sub>React Native · Expo · Qdrant · AWS Bedrock</sub><br/>
+[swirl.style](https://swirl.style) · [Google Play](https://play.google.com/store/apps/details?id=com.swirl.style) · [App Store](https://apps.apple.com/us/app/swirl/id6761927064)
 
-[![App Store](https://img.shields.io/badge/App_Store-0D1117?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/swirl/id6761927064)
+### Flick
+**AI fashion discovery that learns your taste as you swipe.**
 
-[![Google Play](https://img.shields.io/badge/Google_Play-0D1117?style=for-the-badge&logo=googleplay&logoColor=58A6FF)](https://play.google.com/store/apps/details?id=com.swirl.style)
+Browse, or just ask for what you want. Save pieces into collections and build curated lists other people can follow. A Flutter client and a Go backend, with the AI running as its own FastAPI service on Qdrant vector search.
 
-[![Website](https://img.shields.io/badge/swirl.style-0D1117?style=for-the-badge&logo=safari&logoColor=58A6FF)](https://swirl.style)
+<sub>Flutter · Go · FastAPI · Qdrant · Redis · Docker · Azure</sub>
 
-</td>
-</tr>
-</table>
+### Clutch
+**Emergency info on your lock screen, in your wallet and in a QR code.**
 
-**Network** · A swipe-based discovery app for the BITS Pilani student community, taken to production and since retired. <sub>React Native · Node.js</sub>
+Anyone who scans it gets one-tap call buttons, and the details travel in the part of the link browsers never send to a server. No account, no analytics, works offline, and the Android build has no internet permission at all. Encrypted family profiles, a printable wallet card, and four languages. Open source.
 
-<br/>
+<sub>Flutter · Dart · Home screen widgets · NFC · Encrypted local storage</sub><br/>
+[Read the code](https://github.com/Mohith32/clutch)
 
-## Building now
+### Inkling
+**Notes and to-dos with an AI assistant, for people who want their notes to look good.**
 
-| Project | What it is | Built with |
-|---|---|---|
-| **X-QSO** | Hybrid cryptography platform blending AES-256, post-quantum crypto (ML-KEM, ML-DSA) and simulated QKD (BB84), with an explainable AI layer that picks the right algorithm and shows why. Six-person team. | Python · Qiskit · XGBoost · SHAP |
-| **Autonomous Delivery Robot** | Leading a college-sanctioned team turning an electric ride-on vehicle into an autonomous campus delivery platform: waypoint navigation, obstacle avoidance and QR-based parcel unlock. | Jetson Orin Nano · Arduino Mega · Computer Vision |
-| **Kavach** | A pre-payment check that flags investment scams before the money moves. AI plus security, built with a co-founder mindset. | Flutter · Python |
-| **Flick** | Fashion discovery platform built around vector search, on my own cloud stack. | Flutter · Go · FastAPI · Qdrant · Docker · Azure |
+A Notion-style block editor where anything the assistant wants to change comes back as a plan you approve and can undo. Spoken notes get tidied up automatically, and dated to-dos land in your calendar. Private behind your own PIN.
 
-<br/>
+<sub>Flutter · Dart · Speech recognition · Secure storage</sub>
 
-## Earlier work
+### StillMe
+**An AI companion for people living with dementia.**
 
-**StillMe** · AI dementia companion with a living memory knowledge graph, voice I/O and cognitive decline monitoring. Built for the Capgemini AgentifAI Buildathon 2026. <sub>Neo4j · Spring Boot · FastAPI · AWS Bedrock · React Native</sub>
+A living memory knowledge graph, voice in and out, and cognitive decline monitoring. Built for the Capgemini AgentifAI Buildathon 2026.
 
-**Research** · Perception-to-action pipeline for real-time pothole response in autonomous vehicles. <sub>YOLOv8 · ByteTrack · Inverse Perspective Mapping</sub>
+<sub>Neo4j · Spring Boot · FastAPI · AWS Bedrock · React Native</sub>
 
 <br/>
 
-## Toolkit
+## Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,go,ts,fastapi,spring,react,flutter&theme=dark" alt="Languages and frameworks"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,redis,docker,azure,aws,githubactions,linux,git&theme=dark" alt="Data and infrastructure"/>
-</p>
-
-<p align="center"><sub>plus Qdrant · Neo4j · Qiskit · Claude API · AWS Bedrock · Jetson</sub></p>
+**Mobile** &nbsp; React Native, Expo, Flutter<br/>
+**Backend** &nbsp; Go, Spring Boot, NestJS, FastAPI, PostgreSQL, Redis<br/>
+**AI** &nbsp; LLM search, recommendations, RAG, Qdrant, AWS Bedrock<br/>
+**Shipping** &nbsp; Play Store and App Store releases, CI/CD, Docker, Azure
 
 <br/>
 
-## Off the keyboard
+## Off the screen
 
-🏎️ **BAJA SAE 2025, All India Rank 3.** Led the ACC sub-team, building Adaptive Cruise Control and Automatic Emergency Braking.
-
-🤖 **Long game:** robotics and autonomous systems, with AI, systems and security as my edge.
+Led the Adaptive Cruise Control and emergency braking team on a BAJA SAE car that finished **All India Rank 3** in 2025. Long term, I'm headed toward robotics and autonomous systems.
 
 <br/>
 
-<div align="center">
-
-**Looking for** early-stage startups and product teams that want an engineer who owns outcomes, not just tickets.
-
-[Portfolio](https://mohithkumar.vercel.app) · [LinkedIn](https://linkedin.com/in/mohithkumar2907)
-
-</div>
+<sub>Open to founding and early engineering roles at product startups.</sub>
